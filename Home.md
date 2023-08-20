@@ -1,13 +1,13 @@
 figma url  
 https://www.figma.com/file/UIr6uZd5AWIDNsyEpEkMjh/%E7%84%A1%E9%A1%8C?type=design&node-id=0-1&mode=design&t=jQE8vudXPdu5Z4TD-0
 
-リソース&データ設計
+リソース&データ設計  
 https://bootcamp.fjord.jp/reports/78976
 
-エレベーターピッチ
+エレベーターピッチ  
 https://bootcamp.fjord.jp/reports/78926
 
-エレベーターピッチ
+エレベーターピッチ  
 ```
 RubyMine-Masterというサービスは、
 RubyMineのショートカットキーを覚えられない問題を解決したい
